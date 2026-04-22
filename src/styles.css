@@ -1,1 +1,107 @@
-/* You can add global styles to this file, and also import other style files */
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+  color: #222;
+}
+
+/* Center app content */
+app-root {
+  display: block;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* ===== HEADINGS ===== */
+h2, h3 {
+  text-align: center;
+  color: #1f2937;
+}
+
+/* ===== CARD STYLE ===== */
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ===== INPUTS ===== */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px rgba(79,70,229,0.3);
+}
+
+/* ===== BUTTONS ===== */
+button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  margin-top: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #3730a3;
+}
+
+/* delete button */
+button.delete {
+  background: #ef4444;
+}
+
+button.delete:hover {
+  background: #b91c1c;
+}
+
+/* ===== TRANSACTION LIST ===== */
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border-left: 5px solid #4f46e5;
+}
+
+/* income vs expense colors */
+.income {
+  border-left-color: #22c55e;
+}
+
+.expense {
+  border-left-color: #ef4444;
+}
+
+/* ===== AUTH BOX (LOGIN/REGISTER) ===== */
+.auth-box {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* ===== DASHBOARD LAYOUT ===== */
+.dashboard {
+  display: grid;
+  gap: 15px;
+}
